@@ -23,7 +23,7 @@ An administrative digital forensics intake register and evidence verification sy
   - Search by Case ID and Evidence ID.
   - Formatted text custody report generation (`reports/`).
   - Fact-checking log of forensic memo claims ([`AI_Verification_Log.md`](./DigitalEvidenceSystem/AI_Verification_Log.md)).
-  - Automated unit test suite with 100% pass rate ([`tests/test_application.py`](./DigitalEvidenceSystem/tests/test_application.py)).
+  - Automated unit test suite with 100% pass rate (15 test scenarios) ([`tests/test_application.py`](./DigitalEvidenceSystem/tests/test_application.py)).
 
 ---
 

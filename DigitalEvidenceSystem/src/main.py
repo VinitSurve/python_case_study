@@ -464,7 +464,13 @@ def generate_custody_report(
         return False, msg, None
 
     reports_path = Path(reports_dir)
-    reports_path.mkdir(parents=True, exist_ok=True)
+    try:
+        reports_path.mkdir(parents=True, exist_ok=True)
+    except PermissionError:
+        return False, "Permission denied creating reports directory.", None
+    except OSError as err:
+        return False, f"File system error creating reports directory: {err}", None
+
     report_file = reports_path / f"custody_report_{evidence_id}.txt"
 
     now_str = datetime.now().astimezone().isoformat(timespec="seconds")

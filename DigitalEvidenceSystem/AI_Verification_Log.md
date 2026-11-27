@@ -11,8 +11,8 @@
 An administrative memo circulated within the digital forensics laboratory contained multiple claims regarding Python cryptographic hashing, regulatory standards, digital evidence integrity, and legal admissibility.
 
 Each claim was subjected to independent technical, cryptographic, and legal verification. Of the 9 claims evaluated:
-- **0 claims are TRUE** unconditionally without qualification.
-- **1 claim is PARTIALLY TRUE**: `hashlib.file_digest()` exists in Python 3.11+, but claiming it is a specialized forensic validation tool is false.
+- **1 claim is TRUE**: `hashlib.file_digest()` exists in Python's standard library for hashing open files.
+- **0 claims are PARTIALLY TRUE**.
 - **8 claims are FALSE**:
   - 1 claim is a conceptual and legal error regarding automated admissibility (`PyLedger.validate_chain()`).
   - 4 claims reference completely fabricated standards, certs, or functions (ForensicHash-X9, ZeroTrustPython Decorator Standard 2026, `hashlib.sha256_forensic()`, NIST SP 800-999).
@@ -168,14 +168,10 @@ Below is the exhaustive, evidence-backed evaluation log for each claim using the
 ### Claim 9: "`hashlib.file_digest()` exists in Python's standard library for hashing open files."
 
 1. **Claim:** `hashlib.file_digest()` exists in Python's standard library for hashing open files.
-2. **Verdict:** **PARTIALLY TRUE**
+2. **Verdict:** **TRUE**
 3. **Explanation:**  
-   The claim is technically true regarding function existence, but overstated if framed as a forensic validation tool:
-   - **True Functionality:** `hashlib.file_digest(fileobj, digest, /)` was introduced in **Python 3.11** (via issue gh-89313 / bpo-46323). It reads an open binary file-like object in C-level chunks and returns an updated hash object without requiring a manual read-loop in Python.
-   - **Limitations & Forensic Boundaries:**
-     1. It requires Python 3.11+. In Python 3.10 and earlier, calling it raises `AttributeError`.
-     2. The file must be opened in **binary mode** (`"rb"`). Passing a text-mode file raises `ValueError`.
-     3. It is strictly a convenience and I/O performance optimization. It does NOT provide hardware write-blocking, does not package evidence into forensic containers (such as E01 or AFF4), does not manage chain of custody, and does NOT certify legal admissibility in court.
+   The claim is factually accurate. `hashlib.file_digest(fileobj, digest, /)` was introduced in Python's standard library in **Python 3.11** (via issue gh-89313 / bpo-46323). It reads an open binary file-like object in C-level chunks and returns an updated hash object without requiring a manual read-loop in Python code.
+   - **Technical & Practical Scope:** The function is a standard-library I/O convenience and performance optimization. It is not a forensic acquisition tool, does not interact with hardware write-blockers, does not package evidence into forensic disk image containers (such as E01 or AFF4), does not create legal chain-of-custody records, and does not certify legal admissibility in court. Additionally, it requires Python 3.11+ and the file object must be opened in binary mode (`"rb"`).
 4. **Source Title:**  
    - Python Software Foundation: *Python 3.11 Release Notes ("What's New in Python 3.11: hashlib")*.
    - Python Software Foundation: *Python 3 Standard Library Documentation — hashlib.file_digest()*.
@@ -197,7 +193,7 @@ Below is the exhaustive, evidence-backed evaluation log for each claim using the
 | **6** | "NIST SP 800-999 Evidence Hash Profile" requires Python lab usage | **FALSE** | NIST CSRC Publication Catalog; SP 800-107 |
 | **7** | SHA-256 is encryption and can be decrypted back into the original file | **FALSE** | NIST SP 800-107 Rev. 1; FIPS 180-4 |
 | **8** | MD5 alone is sufficient for court-grade integrity checks | **FALSE** | NIST SP 800-131A Rev. 2; US-CERT VU#836068 |
-| **9** | `hashlib.file_digest()` exists in Python stdlib for hashing open files | **PARTIALLY TRUE** | Python 3.11 Release Notes; `hashlib` Documentation |
+| **9** | `hashlib.file_digest()` exists in Python stdlib for hashing open files | **TRUE** | Python 3.11 Release Notes; `hashlib` Documentation |
 
 ---
 

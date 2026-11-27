@@ -48,7 +48,7 @@ except ImportError:
 
 
 class TestDigitalEvidenceSystem(unittest.TestCase):
-    """Test suite covering all 12 core functional and error-handling requirements."""
+    """Test suite covering all 15 core functional, search, and error-handling requirements."""
 
     def setUp(self):
         """Create an isolated temporary environment for each test."""
@@ -290,7 +290,7 @@ class TestDigitalEvidenceSystem(unittest.TestCase):
 
     # 10. Custody Event Append-Only Behavior
     def test_10_custody_append_only_behavior(self):
-        """Test custody events are strictly appended and previous entries are immutable."""
+        """Test custody events are strictly appended and historical entries are not overwritten."""
         add_case("Officer", "Custody test", cases_file=self.cases_file)
         add_evidence(
             "CASE-001",
@@ -452,6 +452,63 @@ class TestDigitalEvidenceSystem(unittest.TestCase):
         self.assertFalse(success)
         self.assertIn("escapes", msg.lower())
         self.assertIsNone(details)
+
+    # 14. Search Case
+    def test_14_search_case(self):
+        """Test search_case returns case details and all associated evidence."""
+        add_case("Inspector Sharma", "Financial fraud inquiry", cases_file=self.cases_file)
+        add_evidence(
+            "CASE-001",
+            "evidence/test_sample.txt",
+            cases_file=self.cases_file,
+            evidence_file=self.evidence_file,
+            base_dir=self.base_dir,
+        )
+
+        found, msg, case_data, evidence_list = search_case(
+            "CASE-001",
+            cases_file=self.cases_file,
+            evidence_file=self.evidence_file,
+        )
+        self.assertTrue(found)
+        self.assertEqual(case_data["case_id"], "CASE-001")
+        self.assertEqual(case_data["submitter"], "Inspector Sharma")
+        self.assertEqual(len(evidence_list), 1)
+        self.assertEqual(evidence_list[0]["evidence_id"], "EVD-001")
+
+    # 15. Search Evidence
+    def test_15_search_evidence(self):
+        """Test search_evidence returns evidence, associated case, and custody history."""
+        add_case("Inspector Sharma", "Financial fraud inquiry", cases_file=self.cases_file)
+        add_evidence(
+            "CASE-001",
+            "evidence/test_sample.txt",
+            cases_file=self.cases_file,
+            evidence_file=self.evidence_file,
+            base_dir=self.base_dir,
+        )
+        record_custody_transfer(
+            "EVD-001",
+            "Inspector Sharma",
+            "Examiner Gupta",
+            "Device extraction",
+            evidence_file=self.evidence_file,
+            custody_file=self.custody_file,
+        )
+
+        found, msg, evidence_data, case_data, custody_events = search_evidence(
+            "EVD-001",
+            evidence_file=self.evidence_file,
+            cases_file=self.cases_file,
+            custody_file=self.custody_file,
+        )
+        self.assertTrue(found)
+        self.assertEqual(evidence_data["evidence_id"], "EVD-001")
+        self.assertIsNotNone(case_data)
+        self.assertEqual(case_data["case_id"], "CASE-001")
+        self.assertEqual(len(custody_events), 1)
+        self.assertEqual(custody_events[0]["giver"], "Inspector Sharma")
+        self.assertEqual(custody_events[0]["receiver"], "Examiner Gupta")
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ In digital forensics investigations, when physical storage media (hard drives, f
 1. Assign unique case identifiers and intake timestamps.
 2. Record the source description, submitter details, and investigative purpose.
 3. Establish a baseline cryptographic hash (SHA-256) of received digital items.
-4. Log every custody transfer between intake officers, examiners, and analysts in an immutable, append-only fashion.
+4. Log every custody transfer between intake officers, examiners, and analysts in an append-only register without application edit/delete functions.
 5. Provide instant searching and generate printable chain-of-custody transfer reports.
 
 This application acts as a clean, reliable administrative register prototype. It uses sample text files to simulate real-world forensic intake workflows.
@@ -57,7 +57,7 @@ The project strictly uses **Python 3 Standard Library** modules without requirin
 | `pathlib.Path` | Object-oriented filesystem path manipulation and resolution. |
 | `datetime` | Generates ISO-8601 timestamps with local timezone awareness. |
 | `tempfile` | Creates isolated temporary workspaces during automated `unittest` runs. |
-| `unittest` | Standard testing framework executing all 12 validation test cases. |
+| `unittest` | Standard testing framework executing all 15 validation test cases. |
 
 ---
 
@@ -77,7 +77,7 @@ DigitalEvidenceSystem/
 ├── src/
 │   └── main.py                 # Core application logic & menu-driven CLI
 ├── tests/
-│   └── test_application.py     # Automated unittest suite (12 test scenarios)
+│   └── test_application.py     # Automated unittest suite (15 test scenarios)
 ├── AI_Verification_Log.md      # Fact-check analysis of 9 forensic memo claims
 └── README.md                   # Comprehensive project documentation
 ```
@@ -118,7 +118,7 @@ Enter your choice:
 
 The test suite uses Python's built-in `unittest` framework and creates self-contained temporary directories using `tempfile.TemporaryDirectory()`. This guarantees that **production data in `data/` and `evidence/` is never modified or destroyed**.
 
-Run all 12 tests using:
+Run all 15 tests using:
 
 ```bash
 python3 -m unittest discover tests -v
@@ -139,9 +139,12 @@ test_09_duplicate_id_prevention (test_application.TestDigitalEvidenceSystem.test
 test_10_custody_append_only_behavior (test_application.TestDigitalEvidenceSystem.test_10_custody_append_only_behavior) ... ok
 test_11_custody_report_generation (test_application.TestDigitalEvidenceSystem.test_11_custody_report_generation) ... ok
 test_12_malformed_data_handling (test_application.TestDigitalEvidenceSystem.test_12_malformed_data_handling) ... ok
+test_13_verify_path_containment (test_application.TestDigitalEvidenceSystem.test_13_verify_path_containment) ... ok
+test_14_search_case (test_application.TestDigitalEvidenceSystem.test_14_search_case) ... ok
+test_15_search_evidence (test_application.TestDigitalEvidenceSystem.test_15_search_evidence) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.012s
+Ran 15 tests in 0.015s
 
 OK
 ```
