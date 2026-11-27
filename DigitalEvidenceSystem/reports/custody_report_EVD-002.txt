@@ -1,0 +1,41 @@
+================================================================================
+             DIGITAL EVIDENCE CHAIN-OF-CUSTODY REPORT
+================================================================================
+Report Generated: 2026-11-27T21:26:10+05:30
+Application:      Digital Evidence Intake Register (Administrative Prototype)
+--------------------------------------------------------------------------------
+EVIDENCE METADATA
+--------------------------------------------------------------------------------
+Evidence ID:        EVD-002
+Associated Case ID: CASE-002
+Original Filename:  tampered_evidence.txt
+File Path:          evidence/tampered_evidence.txt
+File Size:          71 bytes
+Recorded SHA-256:   01b488bc7013157dff28bbe32858418304612df46c2bffad6db6f3fc3831862d
+--------------------------------------------------------------------------------
+ASSOCIATED CASE DETAILS
+--------------------------------------------------------------------------------
+Case ID:            CASE-002
+Received Date/Time: 2026-11-27T20:25:38+05:30
+Submitter:          Inspector Vikram
+Description:        Unauthorized server intrusion inquiry
+--------------------------------------------------------------------------------
+CHAIN-OF-CUSTODY HISTORY (1 Event(s))
+--------------------------------------------------------------------------------
+Transfer #1:
+  Timestamp: 2026-11-27T20:25:38+05:30
+  Giver:     Inspector Vikram
+  Receiver:  Cyber Lab Analyst Neha
+  Purpose:   Initial imaging and triage
+
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT / DISCLAIMER
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT: A matching SHA-256 hash confirms bit-level content
+consistency between registration and current state. However, cryptographic hashing
+alone does not prove the identity of the person handling the evidence, lawful
+collection, or legal admissibility in a court of law.
+Note on Custody Records: The application appends custody events and does not provide
+functions to edit or delete existing events. However, the JSONL file itself is not
+cryptographically immutable and can be externally modified by someone with filesystem access.
+================================================================================

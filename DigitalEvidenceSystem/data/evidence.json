@@ -1,0 +1,18 @@
+[
+    {
+        "evidence_id": "EVD-001",
+        "case_id": "CASE-001",
+        "original_filename": "sample_evidence.txt",
+        "file_path": "evidence/sample_evidence.txt",
+        "file_size": 58,
+        "sha256_hash": "78d2938146141c52557a714cadd29c9d351957272cfa0691bb9e27d24a2819ad"
+    },
+    {
+        "evidence_id": "EVD-002",
+        "case_id": "CASE-002",
+        "original_filename": "tampered_evidence.txt",
+        "file_path": "evidence/tampered_evidence.txt",
+        "file_size": 71,
+        "sha256_hash": "01b488bc7013157dff28bbe32858418304612df46c2bffad6db6f3fc3831862d"
+    }
+]

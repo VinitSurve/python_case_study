@@ -1,0 +1,1 @@
+This is a tampered sample evidence file for testing integrity failure.

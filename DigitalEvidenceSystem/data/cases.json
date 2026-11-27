@@ -1,0 +1,14 @@
+[
+    {
+        "case_id": "CASE-001",
+        "received_datetime": "2026-10-30T09:46:59",
+        "submitter": "Rahul Sharma",
+        "description": "Investigation of suspicious digital files"
+    },
+    {
+        "case_id": "CASE-002",
+        "received_datetime": "2026-11-27T20:25:38+05:30",
+        "submitter": "Inspector Vikram",
+        "description": "Unauthorized server intrusion inquiry"
+    }
+]
