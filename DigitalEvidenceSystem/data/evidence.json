@@ -14,5 +14,29 @@
         "file_path": "evidence/tampered_evidence.txt",
         "file_size": 71,
         "sha256_hash": "01b488bc7013157dff28bbe32858418304612df46c2bffad6db6f3fc3831862d"
+    },
+    {
+        "evidence_id": "EVD-003",
+        "case_id": "CASE-001",
+        "original_filename": "network_access.log",
+        "file_path": "evidence/network_access.log",
+        "file_size": 279,
+        "sha256_hash": "4a0e6818c8bd728702770ac848769ff8e3d1b365fd84e83aeb57926cb23233ee"
+    },
+    {
+        "evidence_id": "EVD-004",
+        "case_id": "CASE-003",
+        "original_filename": "phishing_email_header.txt",
+        "file_path": "evidence/phishing_email_header.txt",
+        "file_size": 363,
+        "sha256_hash": "64eb08db22e17e5deca8f7f956b6127bf1ecbfecc50ea3175ec890fe2e550d14"
+    },
+    {
+        "evidence_id": "EVD-005",
+        "case_id": "CASE-004",
+        "original_filename": "database_audit_dump.csv",
+        "file_path": "evidence/database_audit_dump.csv",
+        "file_size": 182,
+        "sha256_hash": "9c344189760446a23c9b7ba559f785dc45314289989c8bcd9c1b41d521889526"
     }
 ]

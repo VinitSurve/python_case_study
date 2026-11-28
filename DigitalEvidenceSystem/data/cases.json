@@ -10,5 +10,17 @@
         "received_datetime": "2026-11-27T20:25:38+05:30",
         "submitter": "Inspector Vikram",
         "description": "Unauthorized server intrusion inquiry"
+    },
+    {
+        "case_id": "CASE-003",
+        "received_datetime": "2026-11-28T09:15:00+05:30",
+        "submitter": "Cyber Cell Inspector Rao",
+        "description": "Phishing campaign and credential theft inquiry"
+    },
+    {
+        "case_id": "CASE-004",
+        "received_datetime": "2026-11-28T11:30:00+05:30",
+        "submitter": "Senior Analyst Anita Desai",
+        "description": "Unauthorized database export and customer data exfiltration"
     }
 ]

@@ -1,0 +1,3 @@
+timestamp,user_id,query_type,table_affected,records_exported
+2026-11-28T02:14:11Z,USR-8821,SELECT,customer_pii,15420
+2026-11-28T02:15:05Z,USR-8821,EXPORT_CSV,financial_records,15420

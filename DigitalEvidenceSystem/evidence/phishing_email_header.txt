@@ -1,0 +1,7 @@
+Delivered-To: victim.employee@company.org
+Received: by 2002:a05:6512:4b1:: with SMTP id v1csp1092823lfg;
+From: "Security Alert" <no-reply@secure-banking-alert.xyz>
+To: victim.employee@company.org
+Subject: Immediate Action Required: Verify Account Credentials
+Date: Fri, 28 Nov 2026 08:45:10 +0530
+Message-ID: <20261128084510.89234.alert@secure-banking-alert.xyz>

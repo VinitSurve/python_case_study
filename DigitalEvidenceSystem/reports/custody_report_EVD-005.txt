@@ -1,0 +1,41 @@
+================================================================================
+             DIGITAL EVIDENCE CHAIN-OF-CUSTODY REPORT
+================================================================================
+Report Generated: 2026-11-28T13:41:44+05:30
+Application:      Digital Evidence Intake Register (Administrative Prototype)
+--------------------------------------------------------------------------------
+EVIDENCE METADATA
+--------------------------------------------------------------------------------
+Evidence ID:        EVD-005
+Associated Case ID: CASE-004
+Original Filename:  database_audit_dump.csv
+File Path:          evidence/database_audit_dump.csv
+File Size:          182 bytes
+Recorded SHA-256:   9c344189760446a23c9b7ba559f785dc45314289989c8bcd9c1b41d521889526
+--------------------------------------------------------------------------------
+ASSOCIATED CASE DETAILS
+--------------------------------------------------------------------------------
+Case ID:            CASE-004
+Received Date/Time: 2026-11-28T11:30:00+05:30
+Submitter:          Senior Analyst Anita Desai
+Description:        Unauthorized database export and customer data exfiltration
+--------------------------------------------------------------------------------
+CHAIN-OF-CUSTODY HISTORY (1 Event(s))
+--------------------------------------------------------------------------------
+Transfer #1:
+  Timestamp: 2026-11-28T11:45:00+05:30
+  Giver:     Senior Analyst Anita Desai
+  Receiver:  Database Forensics Lead Patel
+  Purpose:   Database query audit log ingestion and preservation
+
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT / DISCLAIMER
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT: A matching SHA-256 hash confirms bit-level content
+consistency between registration and current state. However, cryptographic hashing
+alone does not prove the identity of the person handling the evidence, lawful
+collection, or legal admissibility in a court of law.
+Note on Custody Records: The application appends custody events and does not provide
+functions to edit or delete existing events. However, the JSONL file itself is not
+cryptographically immutable and can be externally modified by someone with filesystem access.
+================================================================================

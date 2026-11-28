@@ -1,0 +1,4 @@
+2026-10-30 08:14:22 [AUTH] Failed login for admin from 192.168.1.105
+2026-10-30 08:14:28 [AUTH] Failed login for admin from 192.168.1.105
+2026-10-30 08:14:35 [AUTH] Successful login for admin from 192.168.1.105
+2026-10-30 08:15:10 [SESSION] Elevated privilege requested by admin

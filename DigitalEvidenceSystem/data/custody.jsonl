@@ -1,3 +1,8 @@
 {"evidence_id": "EVD-001", "giver": "Rahul Sharma", "receiver": "Amit Verma", "timestamp": "2026-10-30T10:16:22+05:30", "purpose": "Initial Evidence examination"}
 {"evidence_id": "EVD-001", "giver": "Amit Verma", "receiver": "Priya Shah", "timestamp": "2026-10-30T10:17:03+05:30", "purpose": "Detailed File analysis"}
 {"evidence_id": "EVD-002", "giver": "Inspector Vikram", "receiver": "Cyber Lab Analyst Neha", "timestamp": "2026-11-27T20:25:38+05:30", "purpose": "Initial imaging and triage"}
+{"evidence_id": "EVD-003", "giver": "Rahul Sharma", "receiver": "Amit Verma", "timestamp": "2026-10-30T10:20:00+05:30", "purpose": "Intake registration and log hash verification"}
+{"evidence_id": "EVD-003", "giver": "Amit Verma", "receiver": "Network Forensics Specialist Meera", "timestamp": "2026-10-30T14:30:00+05:30", "purpose": "IP address tracing and syslog anomaly detection"}
+{"evidence_id": "EVD-004", "giver": "Cyber Cell Inspector Rao", "receiver": "Forensic Officer K. Nair", "timestamp": "2026-11-28T09:30:00+05:30", "purpose": "Seizure from email gateway server and initial intake"}
+{"evidence_id": "EVD-004", "giver": "Forensic Officer K. Nair", "receiver": "Malware Analyst S. Roy", "timestamp": "2026-11-28T10:45:00+05:30", "purpose": "Header parsing and domain spoofing analysis"}
+{"evidence_id": "EVD-005", "giver": "Senior Analyst Anita Desai", "receiver": "Database Forensics Lead Patel", "timestamp": "2026-11-28T11:45:00+05:30", "purpose": "Database query audit log ingestion and preservation"}

@@ -1,0 +1,47 @@
+================================================================================
+             DIGITAL EVIDENCE CHAIN-OF-CUSTODY REPORT
+================================================================================
+Report Generated: 2026-11-28T13:41:44+05:30
+Application:      Digital Evidence Intake Register (Administrative Prototype)
+--------------------------------------------------------------------------------
+EVIDENCE METADATA
+--------------------------------------------------------------------------------
+Evidence ID:        EVD-004
+Associated Case ID: CASE-003
+Original Filename:  phishing_email_header.txt
+File Path:          evidence/phishing_email_header.txt
+File Size:          363 bytes
+Recorded SHA-256:   64eb08db22e17e5deca8f7f956b6127bf1ecbfecc50ea3175ec890fe2e550d14
+--------------------------------------------------------------------------------
+ASSOCIATED CASE DETAILS
+--------------------------------------------------------------------------------
+Case ID:            CASE-003
+Received Date/Time: 2026-11-28T09:15:00+05:30
+Submitter:          Cyber Cell Inspector Rao
+Description:        Phishing campaign and credential theft inquiry
+--------------------------------------------------------------------------------
+CHAIN-OF-CUSTODY HISTORY (2 Event(s))
+--------------------------------------------------------------------------------
+Transfer #1:
+  Timestamp: 2026-11-28T09:30:00+05:30
+  Giver:     Cyber Cell Inspector Rao
+  Receiver:  Forensic Officer K. Nair
+  Purpose:   Seizure from email gateway server and initial intake
+
+Transfer #2:
+  Timestamp: 2026-11-28T10:45:00+05:30
+  Giver:     Forensic Officer K. Nair
+  Receiver:  Malware Analyst S. Roy
+  Purpose:   Header parsing and domain spoofing analysis
+
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT / DISCLAIMER
+--------------------------------------------------------------------------------
+LEGAL & FORENSIC CAVEAT: A matching SHA-256 hash confirms bit-level content
+consistency between registration and current state. However, cryptographic hashing
+alone does not prove the identity of the person handling the evidence, lawful
+collection, or legal admissibility in a court of law.
+Note on Custody Records: The application appends custody events and does not provide
+functions to edit or delete existing events. However, the JSONL file itself is not
+cryptographically immutable and can be externally modified by someone with filesystem access.
+================================================================================
